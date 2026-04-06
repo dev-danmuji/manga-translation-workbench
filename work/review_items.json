@@ -1,0 +1,598 @@
+{
+  "version": 1,
+  "work_id": "infer_short_paper_textsfx_20260406_145822",
+  "generated_at": "2026-04-06T15:23:41+09:00",
+  "source": {
+    "ocr_dir": "",
+    "image_root": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image",
+    "class_filter": [
+      "sound",
+      "text"
+    ],
+    "restored": true,
+    "note": "Restored from purge/session traces after accidental deletion."
+  },
+  "items": [
+    {
+      "item_uuid": "f80d3e60a78b4596bd4d6184da07bd91",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 10,
+      "type": "sfx",
+      "bbox_xyxy": [
+        814,
+        1925,
+        919,
+        2093
+      ],
+      "anchor_point": [
+        866.5,
+        2009.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "eb184bdc74714209bf30d09b3a5001ba",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 11,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        1968,
+        506,
+        2099,
+        779
+      ],
+      "anchor_point": [
+        2033.5,
+        642.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "84ead0c3992e462190d6df1a51c52ccd",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 15,
+      "type": "sfx",
+      "bbox_xyxy": [
+        1031,
+        986,
+        1123,
+        1214
+      ],
+      "anchor_point": [
+        1077.0,
+        1100.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "3c6d7e8eb1a44d519f214c1358c9914b",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 16,
+      "type": "sfx",
+      "bbox_xyxy": [
+        618,
+        492,
+        709,
+        742
+      ],
+      "anchor_point": [
+        663.5,
+        617.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "7c32e837fbd54486836df8fd7a57b104",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 17,
+      "type": "sfx",
+      "bbox_xyxy": [
+        254,
+        454,
+        347,
+        710
+      ],
+      "anchor_point": [
+        300.5,
+        582.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "b6b906aae7a54908a7a3b4bd5b336f77",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 18,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        1046,
+        477,
+        1147,
+        718
+      ],
+      "anchor_point": [
+        1096.5,
+        597.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "39beb40d76874a00a4d8bc84d2cde69e",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 19,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        1287,
+        1595,
+        1496,
+        2376
+      ],
+      "anchor_point": [
+        1391.5,
+        1985.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "0e8058933db14f9f93a41d5029614ab7",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_1",
+      "page_index": 0,
+      "item_index": 20,
+      "type": "sfx",
+      "bbox_xyxy": [
+        1484,
+        479,
+        1569,
+        820
+      ],
+      "anchor_point": [
+        1526.5,
+        649.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_1.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "a48e694d61da4f7b80e43c16a56dad31",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 10,
+      "type": "sfx",
+      "bbox_xyxy": [
+        363,
+        1466,
+        559,
+        1865
+      ],
+      "anchor_point": [
+        461.0,
+        1665.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "71409d733b494e93b44f6a6e7f6aeff9",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 11,
+      "type": "sfx",
+      "bbox_xyxy": [
+        856,
+        1954,
+        1084,
+        2208
+      ],
+      "anchor_point": [
+        970.0,
+        2081.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "c8099234f2dd4ecaa10cacb3f56eea61",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 12,
+      "type": "sfx",
+      "bbox_xyxy": [
+        1741,
+        1004,
+        2354,
+        1381
+      ],
+      "anchor_point": [
+        2047.5,
+        1192.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "050c5cab2dfa44ee9e76b2a4ff132148",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 13,
+      "type": "sfx",
+      "bbox_xyxy": [
+        856,
+        232,
+        1186,
+        712
+      ],
+      "anchor_point": [
+        1021.0,
+        472.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "9df01308cb354520a9170c7752ef66e5",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 14,
+      "type": "sfx",
+      "bbox_xyxy": [
+        1597,
+        2015,
+        1684,
+        2223
+      ],
+      "anchor_point": [
+        1640.5,
+        2119.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "b4f7464018f44b818cebd822067c047a",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 15,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        450,
+        512,
+        712,
+        1151
+      ],
+      "anchor_point": [
+        581.0,
+        831.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "153ba6bfa7ad4a3db3a3665f2bf4b162",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 16,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        1928,
+        398,
+        2105,
+        1077
+      ],
+      "anchor_point": [
+        2016.5,
+        737.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "b174c5ee5c454aa195add3baac5c7790",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 18,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        1952,
+        2019,
+        2114,
+        2430
+      ],
+      "anchor_point": [
+        2033.0,
+        2224.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "25311fbec21c4e7eb456625119c6ca68",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 22,
+      "type": "sfx",
+      "bbox_xyxy": [
+        1868,
+        1994,
+        1957,
+        2142
+      ],
+      "anchor_point": [
+        1912.5,
+        2068.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "07d50722c1a24da192d236a9d3f6c96a",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 23,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        2130,
+        1534,
+        2178,
+        1702
+      ],
+      "anchor_point": [
+        2154.0,
+        1618.0
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "5e318a915c2d4652983222e1e92f4ba5",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 24,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        1422,
+        1596,
+        1465,
+        1827
+      ],
+      "anchor_point": [
+        1443.5,
+        1711.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    },
+    {
+      "item_uuid": "6427d99ee4dd496590a6e65cbcff0ce6",
+      "work_id": "infer_short_paper_textsfx_20260406_145822",
+      "page_id": "Manga_Gen_AI_2",
+      "page_index": 1,
+      "item_index": 29,
+      "type": "dialogue",
+      "bbox_xyxy": [
+        516,
+        2088,
+        561,
+        2403
+      ],
+      "anchor_point": [
+        538.5,
+        2245.5
+      ],
+      "crop_path": "",
+      "source_path": "c:/Users/wjdtk/Desktop/Manga_translator_with_annotator/work/image/Manga_Gen_AI_2.png",
+      "ocr_engine": "mangaocr",
+      "mangaocr_raw": "",
+      "jp_transcript": "",
+      "kr_corpus": "",
+      "annotation": "",
+      "status": "new",
+      "notes": "",
+      "confidence": 0.0,
+      "updated_at": "2026-04-06T15:23:41+09:00"
+    }
+  ],
+  "updated_at": "2026-04-06T15:23:41+09:00"
+}

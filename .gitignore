@@ -1,0 +1,7 @@
+*.jpg
+*.pdf
+*.txt
+
+!_crash_faulthandler.txt
+!_dnd_sim_log.txt
+!.venv/
