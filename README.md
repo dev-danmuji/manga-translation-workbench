@@ -1,4 +1,4 @@
-﻿# review_tool.py 사용 가이드
+﻿manga-translation-workbench 사용 가이드
 
 ## 개요
 `review_tool.py`는 `work/review_items.json`을 불러 번역 검수/수정을 진행하는 PySide6 GUI 도구입니다.
